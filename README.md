@@ -1,6 +1,4 @@
-# Case Study 03: Reasoning-Models-Safety-and-Monitorability
-
-## Safety and Monitorability of Reasoning Models: A Case Study in Faithfulness, Evaluation and Oversight
+# Case Study 03: Safety and Monitorability of Reasoning Models: Faithfulness, Evaluation and Oversight
 
 The emergence of reasoning-capable language models presents a significant challenge for AI safety: to what extent can their generated reasoning traces be trusted as evidence of their underlying behaviour, intentions and computational processes? While reasoning traces offer a potentially valuable source of information for monitoring and oversight, their reliability, completeness and susceptibility to manipulation remain open research questions.
 
